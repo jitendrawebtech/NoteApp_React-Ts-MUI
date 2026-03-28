@@ -4,7 +4,7 @@ import Note from "./Note"
 
 interface NotesProps {
   notes: NoteObject[],
-  deleteNote: (id: number) => void
+  deleteNote: (id: string) => void
 }
 
 const Notes = ({ notes, deleteNote }: NotesProps) => {

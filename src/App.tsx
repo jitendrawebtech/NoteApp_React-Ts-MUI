@@ -21,7 +21,7 @@ function App() {
     sessionStorage.setItem('notes', JSON.stringify([note, ...notes]));
   }
 
-  const deleteNote = (id: number) => {
+  const deleteNote = (id: string) => {
     const updatedNotes = notes.filter(note => note.id !== id);
     setNotes(updatedNotes);
     sessionStorage.setItem('notes', JSON.stringify(updatedNotes));

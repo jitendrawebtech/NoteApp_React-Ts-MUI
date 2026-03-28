@@ -31,7 +31,7 @@ const Container = styled(Box)`
 `
 
 const defaultObj = {
-  id: 0,
+  id: '',
   title: '',
   details: '',
   color: '#545454',
